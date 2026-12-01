@@ -1,17 +1,21 @@
 {
-  "version": "3.33.2",
-  "notes": "Hős pontszám funkció kivéve (Statisztika és In game): marad a korábbi állapot",
+  "version": "3.34.0",
+  "notes": "Új felület (Premium Gaming 3.2.1): filmszerű hős-banner, hőskártyák, Tier List sávok és Meta toplista, keskeny ablak navigáció, egységes szerepnevek, külön Tier/Meta rendezés; biztonság: a hibajelentő nem tartalmaz beégetett webhookot",
   "files": {
     "mayhem_tiers.txt": "f1ffd6e2970b7894f501e5302c485c1e9bbc062ba9e2391a56afc00f7c6fe946",
     "OLVASS_EL.txt": "54e0b24c9f8b9108f4e7f37547a3b8ab169b63b39de87fac4528921f906a4a21",
-    "rmcore_3_33_2.cp312-win_amd64.pyd": "e09803affd45c0187895edba1ec3955723cdb4705cb65e64f097b11c4393677c",
-    "server.py": "68fa89e41552bb18d64c7fc895c92b95eaed1b9491cd08bc72ce5219b73d4ad9",
-    "web/app.js": "f532543831fe69e5878e5e4dbe4c27188884454a66bfc6596279535ba35421cb",
+    "rmcore_3_34_0.cp312-win_amd64.pyd": "2ebf03ccf90f49b7c1675ff1cf57a5d524f0f651d037d753f293c26772261921",
+    "server.py": "0126067e26589afbaab29bf03269f6a1c7b3fc281716865604588e8d804cd6ce",
+    "web/app.js": "47e81461407fe38092628f571069e0ec828da8a12c07161e985d10ba2cd07258",
     "web/fx.css": "a2c0e8bd5fa910f46c836496257be2fc46e438197c3a9089af2545820278f716",
     "web/fx.js": "7380ca63a13b4463f52572792cb24f5cad89319d0e5863223eb211db52ac9bec",
     "web/i18n.js": "05767ae19015cf7e7ca830070a658eb7e29e3d0fc7fc8f124076485e64503017",
-    "web/index.html": "e6d5071fedfe153dd18ceef5b7ec125e576a16da501959772b6ed4f35b659480",
+    "web/index.html": "ddadb46bb19aee1a811740ae01a1a10fa3c01eea67042d73eae7396fceb298f2",
     "web/logo.svg": "f861d08e48aa3b2c86d6517a3a1fc811560f70b64ccaca8b5188b595dd8b87b2",
+    "web/rm2.css": "fd0af56d2b46c32810419a8433e21253becf5326ab4a0bd302cdb84cf3b27465",
+    "web/rm2.js": "70b14702336d07093a8f8b3bd54f5f888f44ef009909381d1625726cd7858cc5",
+    "web/rm3.css": "25fdc634fd2135bd68d112b9c0f82b41b4d7b67ef4c1ce2540070ebf0ec9c617",
+    "web/rm3.js": "dfe4bc5b6b4ff6701f6776aa7708c683c09aa79fc78116276484b946223dd0db",
     "web/style.css": "049e115e38bffcfd5215f3f0f3a11bb385b1279aafb199ff3b1ba415be3583a3"
   }
 }
