@@ -1,19 +1,21 @@
 {
-  "version": "3.35.0",
-  "notes": "Support Draft: élő support-ajánló a Hősválasztásban (Coach K 26.23 adatcsomag, külön pontozómotor): blind és matchup rangsor, tiltott/lockolt hősök kiszűrése, előválasztás külön jelölve, kézi override bizonytalan ellenfél-szerepnél, saját lock után indoklás; az ajánló nem választ és nem lockol",
+  "version": "4.1.0",
+  "notes": "Studio 4.1 – új felület, kézi draftgyakorló, tárgytervező, vásárlási cél, fókuszóra és saját meccselemzés.",
   "files": {
     "mayhem_tiers.txt": "f1ffd6e2970b7894f501e5302c485c1e9bbc062ba9e2391a56afc00f7c6fe946",
     "OLVASS_EL.txt": "54e0b24c9f8b9108f4e7f37547a3b8ab169b63b39de87fac4528921f906a4a21",
-    "rmcore_3_35_0.cp312-win_amd64.pyd": "e36ee99d9a4691746f39a1a02a739d85f3ba292afb86a0652ffd0c872c8b8207",
-    "server.py": "5ef79197986389f9f8fa729493146668dbf97abc7b163afca127141a02042be2",
+    "rmcore_4_1_0.cp312-win_amd64.pyd": "11e1b927db95ac07e91429c65b2a4572ff8fd0f76c51c1334f5e814e2b4f1e37",
+    "server.py": "dfc6d2dd7996cdacbee9cb4795f8d2c6f986bc6694f66e0f9898602ae9057798",
     "support_draft_data.txt": "dc5f7488e9a8a0f80de60a2173d72389865b0f85599e0f66074f1c2c52c11c0b",
     "support_draft_engine.py": "58b6468dc8e3fcb1ef82fa2aff13d1eb57384877fd7a094c13929df953483804",
     "support_draft_tracker.py": "79a32bb193a2ef181782d7445ac72d3d94fa90e9ab59bf90fdb3d3178484d66f",
-    "web/app.js": "ed395f138333b9cac95e0b44b8c55b325faca8666f7538b2538a5b59ac3922a3",
+    "web/app.js": "b5910943dca2e717850b5b73f0977897c9d9053da5305a1bcf1425c202ca51ab",
+    "web/draft4.js": "d39f49fb13c06bbd2ec8238017cca3737aeb8d0a68a39b1da5e88649d7cbb7ed",
+    "web/economy.js": "cfc2b8f00cb2f9a559ab047e3e6b1f76ef9e248c04d012ff3ccafc196dcd9089",
     "web/fx.css": "a2c0e8bd5fa910f46c836496257be2fc46e438197c3a9089af2545820278f716",
     "web/fx.js": "7380ca63a13b4463f52572792cb24f5cad89319d0e5863223eb211db52ac9bec",
     "web/i18n.js": "05767ae19015cf7e7ca830070a658eb7e29e3d0fc7fc8f124076485e64503017",
-    "web/index.html": "6076ac8eb6a9a7ec43f3f50cfb0cc10cc3a8a9d17a691dc750a30e61a2db6024",
+    "web/index.html": "4dffb9babf7c636d7ce3d59bf804040142350ddb923bf0f6ff0dd3d6c7f39c14",
     "web/logo.svg": "f861d08e48aa3b2c86d6517a3a1fc811560f70b64ccaca8b5188b595dd8b87b2",
     "web/rm2.css": "fd0af56d2b46c32810419a8433e21253becf5326ab4a0bd302cdb84cf3b27465",
     "web/rm2.js": "70b14702336d07093a8f8b3bd54f5f888f44ef009909381d1625726cd7858cc5",
@@ -21,6 +23,9 @@
     "web/rm3.js": "dfe4bc5b6b4ff6701f6776aa7708c683c09aa79fc78116276484b946223dd0db",
     "web/sd.css": "a650717348a98f66767e9961a9646248ee0d76312bb0cf95c11e387f8bc2ea83",
     "web/sd.js": "9e36bb49dc53a79631988439b8b8af3d60551896b0d23ed84cf94aeecc4ea5b9",
+    "web/shell4.css": "dc15020c2500c0ccc7a3ae370191e870d9e9fbdbf0281509c3f5aa69d1711030",
+    "web/studio.css": "f6fae77a358d5bc966724351f87672051b82535fd48a99405e597dbda2d4598c",
+    "web/studio.js": "e13ceadd61855c2a3c4161a0b59c52070129a17dcd7b71eb9f64b076ad811e55",
     "web/style.css": "049e115e38bffcfd5215f3f0f3a11bb385b1279aafb199ff3b1ba415be3583a3"
   }
 }
