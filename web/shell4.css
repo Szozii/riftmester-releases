@@ -1,0 +1,35 @@
+/* Studio 4.1 – shared, reversible shell styling. Keep legacy actions and layout. */
+html:root{--bg:#090e17;--glass:#101925;--glass2:#15202e;--gold:#edca85;--gold2:#f5f5f0;--stroke:#283644;--stroke2:#675940;--text:#f2f4f6;--muted:#a9bacc;--dim:#8b9cb0;--good:#68e0c3;--r:12px;--font:Inter,"Segoe UI",system-ui,sans-serif;--font-d:var(--font)}
+body:has(#riftStudio){background:#090e17;color:var(--text);font:14px/1.45 var(--font);font-variant-numeric:tabular-nums}
+body:has(#riftStudio) #bg{opacity:.13}
+body:has(#riftStudio) .shell .sidebar{background:#0d1521!important;border-color:var(--stroke)!important;box-shadow:none!important}
+body:has(#riftStudio) .shell .side-brand span{color:#f5f5f0;font:750 22px/1 var(--font)!important;text-transform:none!important;letter-spacing:-.7px!important}
+body:has(#riftStudio) .shell .side-brand span b{color:#edca85}
+body:has(#riftStudio) .shell .side-btn{background:transparent!important;box-shadow:none!important;border-radius:8px;letter-spacing:normal;color:#bccbda;text-transform:none!important;transition:background .16s ease,color .16s ease}
+body:has(#riftStudio) .sidebar .side-btn span{font-family:var(--font)!important;letter-spacing:0!important;text-transform:none!important;font-weight:550!important}
+body:has(#riftStudio) .shell .side-btn:hover,body:has(#riftStudio) .shell .side-btn.on,body:has(#riftStudio) .shell #rmStudioOpen{color:#edca85!important;background:#edca8510!important;border-color:#edca8540!important}
+body:has(#riftStudio) .shell :is(.glass,.cs-wait,.panel,.stats-card,.sd-panel,.card,.box,.champ-card,.tier-row,.ig-card),body:has(#riftStudio) .drawer-panel{background:linear-gradient(125deg,#131e2c,#101823)!important;border-color:var(--stroke)!important;box-shadow:none!important;backdrop-filter:none}
+body:has(#riftStudio) .shell :is(.glass,.panel,.cs-wait,.stats-card,.card,.sd-panel):before{opacity:.13!important}
+body:has(#riftStudio) .shell :is(h2,h3,.champ-name,.section-title,.card-title,.cs-phase,.sd-title,.page-title,.stats-title),body:has(#riftStudio) .drawer h2{font-family:var(--font)!important;letter-spacing:-.025em!important;text-transform:none!important;color:var(--text);text-shadow:none!important}
+body:has(#riftStudio) .shell :is(.hero,.dd-btn,.mode-tabs,.searchbox,.path .slot){border-color:#304254!important;box-shadow:none!important}
+body:has(#riftStudio) .shell .hero{border-radius:14px}
+body:has(#riftStudio) .shell :is(.dd-btn,.mode-tabs,.searchbox){background:#101a28!important}
+body:has(#riftStudio) .shell .statusline{font:550 13px/1.5 var(--font);letter-spacing:0;text-transform:none;color:var(--muted)}
+body:has(#riftStudio) .shell :is(.mode-tab.on,.mtab.on,.btn.primary){background:#edca85!important;color:#0b1520!important;text-shadow:none!important}
+body:has(#riftStudio) .shell .side-btn:focus-visible{outline:2px solid #edca85;outline-offset:-2px}
+@media(min-width:1000px){
+ body:has(#riftStudio) .shell .side-btn span{font-size:14px!important}
+ body:has(#riftStudio) .shell .side-btn{padding:10px 13px!important}
+ body:has(#riftStudio) .shell :is(.cs-wait p,.placeholder p){font-size:15px}
+}
+@media(max-height:790px) and (min-width:761px){body:has(#riftStudio) .shell .side-btn{padding-block:7px!important}}
+@media(prefers-reduced-motion:reduce){body:has(#riftStudio) .shell *{animation:none!important;transition:none!important}}
+.side-brand .sig{width:37px;max-height:34px}
+.r4bar{display:flex;align-items:center;gap:8px;margin:12px 0 16px}
+.r4bar button{display:inline-flex;align-items:center;gap:9px;color:#eff5ff;background:#152331;border:1px solid #344558;border-radius:8px;padding:10px 14px;cursor:pointer;font:600 14px var(--font)}
+.r4bar button:first-child{color:#edca85;background:#201e1e;border-color:#554832}
+.r4bar button:hover{border-color:#edca85}
+.r4bar svg{width:17px}
+@media(max-width:420px){.r4bar button{padding:9px;font-size:13px;gap:5px}}
+.shell img.r4-absent,#riftStudio img.r4-absent{opacity:0!important}
+.shell :is([data-tt],.abil>*,.slot,.tier-chip):has(>img.r4-absent),#riftStudio .item:has(img.r4-absent){background:linear-gradient(135deg,#38485e 0 49%,#8291a4 49% 51%,#2c3c4d 51%)!important}
